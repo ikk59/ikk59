@@ -1,59 +1,50 @@
-[English](./README_EN.md)
+[中文](./README_CN.md)
 
 ---
 
-你好，我是 ikk59 👋
+Hi, I'm ikk59 👋
 
-探索规律，构建系统，在开源中不断成长。
+Exploring ideas, building systems, and learning in public.
 
-## 关于我
+## About Me
 
-我是一名热爱思考的开源学习者。
+I'm an open-source learner who enjoys exploring patterns, understanding systems, and turning ideas into practical projects.
 
-相比于单纯学习某项技术，我更喜欢探索现象背后的规律，并尝试将理论与工程实践结合，把想法真正落地。
+I believe research and engineering are equally important. Understanding why something works is just as valuable as learning how to build it.
 
-目前主要关注：
+I'm currently exploring AI Agents, system thinking, information theory, cognitive science, and computer vision while continuously improving my software engineering skills.
 
-- AI Agent
-- 系统论（Systems Thinking）
-- 信息论（Information Theory）
-- 认知科学（Cognitive Science）
-- 计算机视觉（Computer Vision）
-- 数据分析
+## What I'm Working On
 
-我认为，研究与工程同等重要。 理解原理能够帮助我们找到更通用的方法，而工程实践能够让这些想法真正产生价值。
+- 🤖 AI Agents
+- 📊 Mathematical Modeling Agent
+- 👁️ Computer Vision & YOLO
+- 📈 Data Analysis
+- 🛠️ Small developer tools & utilities
+- 📚 Learning from open-source projects
 
-## 我正在做
+## How I Learn
 
-- 🤖 数学建模 Agent
-- 👁️ YOLO 与计算机视觉相关项目
-- 📊 数据分析
-- 🛠️ 一些开发小工具（Hook 等）
-- 📚 学习优秀开源项目的设计与实现
+I enjoy learning by:
 
-## 我的学习方式
+- Reading papers and books
+- Building real projects
+- Exploring open-source repositories
+- Writing Markdown notes
+- Watching talks and interviews
+- Asking questions and thinking deeply
 
-我喜欢通过实践不断完善自己的理解。
+## What Drives Me
 
-平时主要会：
+I'm fascinated by systems that can adapt, learn, and solve problems in unfamiliar environments.
 
-- 阅读论文与书籍
-- 做项目
-- 学习优秀开源代码
-- 观看技术访谈
-- 编写 Markdown 笔记
-- 与 AI 交流和思考问题
+Rather than chasing every new technology, I prefer understanding the principles behind them and applying those ideas to build useful software.
 
-## 我相信
+## Goals
 
-保持好奇心，尊重客观事实。
+- Contribute to open source
+- Build meaningful projects
+- Share technical knowledge
+- Keep learning and improving every day
 
-尝试从不同角度理解问题，用系统化思维分析问题，再通过工程实践不断验证自己的想法。
-
-## 未来
-
-希望未来能够持续为开源社区贡献代码，分享学习过程，完成更多真正有价值的项目。
-
-现在的我仍然是一名学习者，但我相信，每一个项目、每一次思考、每一次分享，都会让我离目标更近一步。
-
-保持好奇，持续思考，乐于实践。
+Stay curious. Build thoughtfully. Keep learning.
