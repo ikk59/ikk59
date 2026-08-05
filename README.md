@@ -1,16 +1,59 @@
-## Hi there 👋
+[English](./README_EN.md)
 
-<!--
-**ikk59/ikk59** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+---
 
-Here are some ideas to get you started:
+你好，我是 ikk59 👋
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+探索规律，构建系统，在开源中不断成长。
+
+## 关于我
+
+我是一名热爱思考的开源学习者。
+
+相比于单纯学习某项技术，我更喜欢探索现象背后的规律，并尝试将理论与工程实践结合，把想法真正落地。
+
+目前主要关注：
+
+- AI Agent
+- 系统论（Systems Thinking）
+- 信息论（Information Theory）
+- 认知科学（Cognitive Science）
+- 计算机视觉（Computer Vision）
+- 数据分析
+
+我认为，研究与工程同等重要。 理解原理能够帮助我们找到更通用的方法，而工程实践能够让这些想法真正产生价值。
+
+## 我正在做
+
+- 🤖 数学建模 Agent
+- 👁️ YOLO 与计算机视觉相关项目
+- 📊 数据分析
+- 🛠️ 一些开发小工具（Hook 等）
+- 📚 学习优秀开源项目的设计与实现
+
+## 我的学习方式
+
+我喜欢通过实践不断完善自己的理解。
+
+平时主要会：
+
+- 阅读论文与书籍
+- 做项目
+- 学习优秀开源代码
+- 观看技术访谈
+- 编写 Markdown 笔记
+- 与 AI 交流和思考问题
+
+## 我相信
+
+保持好奇心，尊重客观事实。
+
+尝试从不同角度理解问题，用系统化思维分析问题，再通过工程实践不断验证自己的想法。
+
+## 未来
+
+希望未来能够持续为开源社区贡献代码，分享学习过程，完成更多真正有价值的项目。
+
+现在的我仍然是一名学习者，但我相信，每一个项目、每一次思考、每一次分享，都会让我离目标更近一步。
+
+保持好奇，持续思考，乐于实践。
